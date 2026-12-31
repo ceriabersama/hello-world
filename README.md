@@ -4,4 +4,4 @@ first area landing for learning programming by practice. in this repository i'll
 
 regards,
 
-Yustinus Rio Donato
+Rio Caesar
